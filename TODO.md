@@ -1,3 +1,7 @@
 * T001 : Remove optionally noise offset to use spline base for long-term noise
 * T002 : Make use of MPI native function to let SRoll running using rank!=2^N
 * T003 : Provide the possibility to compute the corrected timeline
+* T004 : Calculer la STD par incidence
+* T005 : Demo softmax
+* T006 : Pouvoir appliquer un changement de hit count dans proj
+* T007 : Faire le doodle et envoie slide (verif conclusion)
