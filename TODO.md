@@ -5,3 +5,4 @@
 * T005 : Demo softmax
 * T006 : Pouvoir appliquer un changement de hit count dans proj
 * T007 : Faire le doodle et envoie slide (verif conclusion)
+* T008 : Figure Phase/incidence
