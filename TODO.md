@@ -6,5 +6,5 @@
 * T007 : Faire le doodle et envoie slide (verif conclusion)
 
 Done:
-* T005 : Demo softmax : To be propagate to foscat
-* T008 : Figure Phase/incidence
+* T005 : Demo softmax : To be propagate to foscat (07/02/2024 -JMD)
+* T008 : Figure Phase/incidence (07/02/2024 -JMD)
