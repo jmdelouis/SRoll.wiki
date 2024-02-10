@@ -1,3 +1,4 @@
+* T010 : Check free of the all2allv information 
 * T001 : Remove optionally noise offset to use spline base for long-term noise
 * T003 : Provide the possibility to compute the corrected timeline
 * T009 : Vérifier boucle de calibration avec un exemple
