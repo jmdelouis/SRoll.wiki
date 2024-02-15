@@ -1,9 +1,10 @@
-* T010 : Check free of the all2allv information 
+
 * T001 : Remove optionally noise offset to use spline base for long-term noise
 * T003 : Provide the possibility to compute the corrected timeline
 * T009 : Vérifier boucle de calibration avec un exemple
 
 Done:
+* T010 : Check free of the all2allv information  (15/02/2024 -JMD)
 * T002 : Make use of MPI native function to let SRoll running using rank!=2^N  (09/02/2024 -JMD)
 * T004 : Calculer la STD par incidence  (09/02/2024 -JMD)
 * T006 : Pouvoir appliquer un changement de hit count dans proj  (09/02/2024 -JMD)
