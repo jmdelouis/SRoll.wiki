@@ -3,6 +3,7 @@
 * T003 : Provide the possibility to compute the corrected timeline
 * T009 : Vérifier boucle de calibration avec un exemple
 * T011 : getting started à écrire
+* T012 : calcul sroll sur GPU => traduction en Tensorflow
 
 Done:
 * T010 : Check free of the all2allv information  (15/02/2024 -JMD)
