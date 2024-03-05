@@ -6,6 +6,7 @@
 * T012 : calcul sroll sur GPU => traduction en Tensorflow
 * T013 : demo reconstruction de template
 * T014 : make the hit count optional (hit=1)
+* T015 : Column PTG to be defined inside the parmater file
 
 Done:
 * T010 : Check free of the all2allv information  (15/02/2024 -JMD)
