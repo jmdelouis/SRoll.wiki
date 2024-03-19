@@ -8,6 +8,7 @@
 * T014 : make the hit count optional (hit=1)
 * T015 : Column PTG to be defined inside the parameter file
 * T016 : make a doc giving the corresponding object of each objet
+* T017 : Bug while runing with one core
 
 Done:
 * T010 : Check free of the all2allv information  (15/02/2024 -JMD)
