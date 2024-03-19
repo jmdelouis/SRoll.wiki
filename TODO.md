@@ -9,6 +9,7 @@
 * T015 : Column PTG to be defined inside the parameter file
 * T016 : make a doc giving the corresponding object of each objet
 * T017 : Bug while runing with one core
+* T018 : ajout indice point dans ring dans shpr pour les splines temporelles
 
 Done:
 * T010 : Check free of the all2allv information  (15/02/2024 -JMD)
