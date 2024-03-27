@@ -10,6 +10,9 @@
 * T016 : make a doc giving the corresponding object of each objet
 * T017 : Bug while runing with one core
 * T018 : ajout indice point dans ring dans shpr pour les splines temporelles
+* T019 : Rattacher le do_mean à la class sparse (avec domean sparse)
+* T020 : Avoir une liste de class sparse 
+* T021 : possibilité d'appeler une fonction pour l'écriture des données sparse
 
 Done:
 * T010 : Check free of the all2allv information  (15/02/2024 -JMD)
