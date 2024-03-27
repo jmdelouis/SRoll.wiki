@@ -11,6 +11,8 @@
 * T019 : Rattacher le do_mean à la class sparse (avec domean sparse)
 * T020 : Avoir une liste de class sparse 
 * T021 : possibilité d'appeler une fonction pour l'écriture des données sparse
+* T022 : Add sigma-clipping
+* T023 : adjust variance using previous iteration and diag information
 
 Done:
 * T018 : ajout indice point dans ring dans shpr pour les splines temporelles
